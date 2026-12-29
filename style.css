@@ -1,0 +1,432 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Netflix Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+/* --- HERO SECTION --- */
+.hero-bg {
+    position: relative;
+    height: 100vh;
+    min-height: 700px;
+    background-image: url('https://assets.nflxext.com/ffe/siteui/vlv3/f841d4c7-10e1-40af-bade-e07e906c9004/74ee05b0-379e-4a6a-b73a-9669bf6fd24d/IN-en-20220502-popsignuptwoweeks-perspective_alpha_website_large.jpg');
+    background-size: cover;
+    background-position: center;
+    border-bottom: 8px solid #232323;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.8) 100%);
+}
+
+.navbar {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 148px;
+    fill: #e50914;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.language-select {
+    background: rgba(0, 0, 0, 0.4);
+    color: white;
+    border: 1px solid #aaa;
+    padding: 6px 20px 6px 10px;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.btn-signin {
+    background-color: #e50914;
+    color: white;
+    text-decoration: none;
+    padding: 7px 17px;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 70%;
+    padding: 0 5%;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    max-width: 800px;
+}
+
+.hero-text h2 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+}
+
+.hero-text p {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+/* --- EMAIL FORM (Floating Labels) --- */
+.email-form {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: 700px;
+    gap: 10px;
+}
+
+.input-container {
+    position: relative;
+    flex: 1;
+    background: rgba(22, 22, 22, 0.7);
+    border: 1px solid rgba(128, 128, 128, 0.7);
+    border-radius: 4px;
+}
+
+.input-container input {
+    width: 100%;
+    height: 55px;
+    background: transparent;
+    border: none;
+    padding: 24px 16px 8px;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+}
+
+.input-container label {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1rem;
+    transition: 0.2s ease all;
+    pointer-events: none;
+}
+
+.input-container input:focus ~ label,
+.input-container input:not(:placeholder-shown) ~ label {
+    top: 14px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 0 24px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #c11119;
+}
+
+/* --- FEATURE ROWS --- */
+.divider {
+    height: 8px;
+    background-color: #232323;
+}
+
+.feature-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.feature-text {
+    flex: 1;
+    padding: 0 3rem;
+}
+
+.feature-text h2 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+
+.feature-text p {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.feature-image {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.feature-image img {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 530px;
+}
+
+/* Videos inside mockup devices */
+.video-tv {
+    position: absolute;
+    z-index: 1;
+    top: 20%;
+    left: 13%;
+    width: 73%;
+    height: 54%;
+}
+
+.video-tv video, .video-devices video {
+    width: 100%;
+    height: 100%;
+}
+
+.video-devices {
+    position: absolute;
+    z-index: 1;
+    top: 10%;
+    left: 18%;
+    width: 63%;
+    height: 47%;
+}
+
+/* Floating Download Card */
+.download-card {
+    position: absolute;
+    z-index: 3;
+    bottom: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    background: #000;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 8px 12px;
+    width: 60%;
+    min-width: 250px;
+    box-shadow: 0 0 2em 0 #000;
+}
+
+.movie-poster {
+    height: 72px;
+    width: auto !important;
+    margin-right: 15px;
+}
+
+.download-text {
+    flex-grow: 1;
+}
+
+.download-text .title {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.download-text .status {
+    color: #0071eb;
+    font-size: 0.9rem;
+}
+
+.download-gif {
+    height: 48px;
+    width: auto !important;
+}
+
+/* --- FAQ SECTION --- */
+.faq-section {
+    padding: 70px 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.faq-section h2 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.faq-list {
+    list-style: none;
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 40px;
+}
+
+.faq-item {
+    margin-bottom: 8px;
+}
+
+.faq-question {
+    width: 100%;
+    background: #2d2d2d;
+    border: none;
+    padding: 24px;
+    font-size: 1.5rem;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.faq-question:hover {
+    background: #414141;
+}
+
+.svg-icon {
+    font-size: 2.5rem;
+    font-weight: 300;
+    transition: transform 0.2s;
+}
+
+.faq-question.open .svg-icon {
+    transform: rotate(45deg);
+}
+
+.faq-answer {
+    background: #2d2d2d;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.25s cubic-bezier(0.5, 0, 0.1, 1);
+    margin-top: 2px;
+}
+
+.faq-answer p {
+    padding: 24px;
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+
+.bottom-email {
+    text-align: center;
+    width: 100%;
+}
+
+.bottom-email p {
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+}
+
+/* --- FOOTER --- */
+.footer {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 70px 5%;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.footer a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: underline;
+}
+
+.footer p {
+    margin-bottom: 30px;
+}
+
+.footer-cols {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+}
+
+.footer-cols ul {
+    list-style: none;
+}
+
+.footer-cols li {
+    margin-bottom: 12px;
+}
+
+.netflix-india {
+    margin-top: 25px;
+    font-size: 0.9rem;
+}
+
+/* --- RESPONSIVENESS --- */
+@media (max-width: 950px) {
+    .feature-row, .feature-row.reverse {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 5%;
+    }
+    
+    .feature-text {
+        padding: 0;
+        margin-bottom: 30px;
+    }
+    
+    .feature-text h2 { font-size: 2.5rem; }
+    
+    .hero-text h1 { font-size: 3rem; }
+    
+    .footer-cols { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .email-form { flex-direction: column; align-items: center; }
+    .input-container { width: 100%; }
+    .btn-primary { width: 100%; justify-content: center; margin-top: 15px; padding: 12px 24px; }
+    .hero-text h1 { font-size: 2rem; }
+    .hero-text h2 { font-size: 1.2rem; }
+    .feature-text h2, .faq-section h2 { font-size: 2rem; }
+    .faq-question, .faq-answer p, .feature-text p { font-size: 1.2rem; }
+}
